@@ -1,0 +1,104 @@
+---
+import background from '../assets/background.svg';
+import headshot from '../assets/headshot.jpg';
+---
+
+<div id="container">
+    <img id="background" src={background.src} alt="" fetchpriority="high" />
+    <main>
+        <section id="hero">
+            <div style="display: flex; gap: 16px;">
+                <img src={headshot.src} alt="Sajid Monowar" width="64" height="64" />
+                <h1>Hi, I'm Sajid Monowar</h1>
+            </div>
+            <p>I'm a first-year engineering student pursuing Mechanical Engineering with a potential focus in HVAC.</p>
+        </section>
+        <section id="links">
+            <h1 style="align-self: flex-start;">Projects</h1>
+            <div class="project-tile">
+                <img src={} alt="Project 1 Thumbnail" />
+                <div class="project-short-description">
+                    <a href="/project1">McMaster ENG 1P13 - Project 1</a>
+                    <p>Short Description of Project 1</p>
+                </div>
+            </div>
+            <div class="project-tile">
+                <img src={} alt="Dome Generator Thumbnail" />
+                <div class="project-short-description">
+                    <a href="/dome_generator">Custom FEA Geodesic Dome Generator</a>
+                    <p>Short Description of Dome Generator</p>
+                </div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<style>
+	#background {
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		z-index: -1;
+	}
+
+    main {
+		height: 100%;
+		display: grid;
+        align-items: center;
+		justify-content: center;
+	}
+
+    #hero {
+		display: flex;
+		align-items: start;
+		flex-direction: column;
+		justify-content: center;
+		padding: 16px;
+	}
+
+    h1 {
+		font-size: 22px;
+		margin-top: 0.25em;
+	}
+
+    #links {
+		display: flex;
+        flex-direction: column;
+		gap: 32px;
+	}
+
+	#links a {
+		display: flex;
+		align-items: center;
+		color: #0147dd;
+		text-decoration: none;
+		transition: color 0.2s;
+	}
+
+	#links a:hover {
+		color: rgb(78, 80, 86);
+	}
+
+    .project-tile {
+        display: flex;
+        background-color: rgba(255, 255, 255, 0.8);
+        padding: 10px;
+        border-radius: 5px;
+    }
+
+    .project-tile img {
+        margin-right: 10px;
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+    }
+
+    .project-short-description {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+</style>
