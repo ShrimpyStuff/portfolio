@@ -97,7 +97,9 @@ import project1 from '../assets/project1_thumbnail.png';
         background-position: 0% 9%;
         z-index: 0;
 
-        animation: fade-out linear both;
+        animation-name: fade-out;
+        animation-timing-function: linear;
+        animation-fill-mode: both;
         animation-timeline: --section-scroll;
         animation-range: contain 0% contain 90%;
 	}
@@ -106,7 +108,9 @@ import project1 from '../assets/project1_thumbnail.png';
     #hero p {
         position: relative;
         z-index: 1;
-        animation: fade-in linear both;
+        animation-name: fade-in;
+        animation-timing-function: linear;
+        animation-fill-mode: both;
         animation-timeline: --section-scroll;
         animation-range: contain 0% contain 90%;
 	}
@@ -120,7 +124,9 @@ import project1 from '../assets/project1_thumbnail.png';
     .hero-heading h1 {
         color: rgb(255, 255, 255);
         text-shadow: 0px 0px 10px rgba(0, 0, 0, 1);
-        animation: slide-in linear both;
+        animation-name: slide-in;
+        animation-timing-function: linear;
+        animation-fill-mode: both;
         animation-timeline: --section-scroll;
         animation-range: contain 0% contain 90%;
     }
@@ -180,7 +186,9 @@ import project1 from '../assets/project1_thumbnail.png';
         object-fit: cover;
         object-position: center top;
 
-        animation: fade-in linear both;
+        animation-name: fade-in;
+        animation-timing-function: linear;
+        animation-fill-mode: both;
         animation-timeline: --section-scroll;
         animation-range: contain 0% contain 90%;
     }
