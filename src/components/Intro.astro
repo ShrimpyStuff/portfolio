@@ -1,8 +1,8 @@
 ---
 import background from '../assets/background.svg';
+import { Image } from 'astro:assets';
 import headshot from '../assets/headshot.jpg';
 import project1 from '../assets/project1_thumbnail.jpg';
-import { Image } from 'astro:assets';
 ---
 
 <div id="container">
@@ -11,7 +11,7 @@ import { Image } from 'astro:assets';
         <div id="scroll-track">
             <section id="hero">
                 <div class="hero-heading">
-                    <Image src={headshot} alt="Sajid Monowar" id="headshot" loading="eager" />
+                    <img src={headshot.src} alt="Sajid Monowar" id="headshot" loading="eager" fetchpriority="high" />
                     <h1>Hi, I'm Sajid Monowar</h1>
                 </div>
                 <p>I'm a first-year engineering student pursuing Mechanical Engineering with a potential focus in HVAC.</p>
@@ -49,7 +49,7 @@ import { Image } from 'astro:assets';
     }
 
     @keyframes slide-in {
-        from { transform: translateX(calc(-150 / 1920 * 100vw)); }
+        from { transform: translateX(calc(-170 / 1920 * 100vw)); }
         to   { transform: translateX(0); color: rgb(0, 0, 0); text-shadow: none; }
     }
 
@@ -93,10 +93,9 @@ import { Image } from 'astro:assets';
         content: "";
         position: absolute;
         inset: 0;
-        background-image: 
-            url('../assets/headshot.jpg');
-        background-size: cover;
-        background-position: 0% 9%;
+        background-image: url('../assets/headshot.jpg');
+        background-size: 80% auto;
+        background-position: 46% 9%;
         z-index: 0;
 
         animation-name: fade-out;
@@ -185,7 +184,6 @@ import { Image } from 'astro:assets';
 
     #headshot {
         margin: 32px;
-        opacity: 0;
         transition: opacity 2s ease-in-out;
         height: 130px;
         width: 130px;
