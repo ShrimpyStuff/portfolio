@@ -1,0 +1,130 @@
+---
+import background from '../assets/background.svg';
+import project1_final from '../assets/project1_thumbnail.jpg';
+import inventor_cover from '../assets/inventor_cover.png';
+import sign_up_screenshot from '../assets/sign_up_screenshot.png';
+import { Image } from 'astro:assets';
+---
+
+<div id="container">
+        <Image id="background" src={background} alt="" fetchpriority="high" />
+        <main>
+            <div id="title" class="section-block">
+                <Image src={inventor_cover} alt="Autodesk Inventor Cover" id="cover" loading="eager"/>
+                <h1>McMaster ENG 1P13 - Project 1</h1>
+                <p style="max-width: 65ch;">A Robotic End Effector to manage a order management system based on the QArm system from Quanser.<br/><br/>The end effector was designed to specifications requiring it to pick up a wide variety of objects and place them in a designated storage space in a smooth, articulate motion.</p>
+            </div>
+            <div class="section-block description">
+                <div style="display: flex; flex-direction: column; gap: 0; align-items: center;">
+                    <Image src={project1_final} alt="Project 1 Thumbnail" height="250" width="250" loading="eager" />
+                    <p style="font-size: 0.875rem; margin-top: 0; max-width: 250px;">Our robotic end effector picking up a witch hat item.</p>
+                </div>
+                <div>
+                    <h3><b>Additional information about Project 1</b></h3>
+                    <p>
+                    <b>Project overview:</b> Development of a robotic package-handling system using the Quanser QArm to transport objects between designated storage and shipping locations based on order information.
+                    </p>
+                    <p>
+                        <b>Sub-team problem statement:</b> Design an end effector capable of securely gripping and handling objects of different sizes and geometries while remaining lightweight and compatible with the QArm.
+                    </p>
+                </div>
+            </div>
+            <div class="section-block description">
+                <div style="display: flex; flex-direction: column; gap: 0; align-items: center;">
+                    <Image src={sign_up_screenshot} alt="Project 1 Thumbnail" width="370" height="250" loading="eager" fit="cover" position="left"/>
+                    <p style="font-size: 0.875rem; margin-top: 0; max-width: 250px;">Our robotic end effector picking up a witch hat item.</p>
+                </div>
+                <div>
+                    <h3><b>Objectives</b></h3>
+                    <p>
+                        <ul>
+                            <li>Accommodate a variety of object shapes and sizes.</li>
+                            <li>Maintain a secure grip during transportation.</li>
+                            <li>Maintain a smooth, articulate, and maneuverable design.</li>
+                        </ul>
+                    </p>
+                    <h3><b>Constraints</b></h3>
+                    <p>
+                        <ul>
+                            <li>Primarily 3D-printed PLA construction.</li>
+                            <li>Lightweight design target of under 100 g, including fasteners.</li>
+                            <li>Compatibility with the Quanser QArm and standard barcode readers.</li>
+                            <li>Limited material and fabrication time.</li>
+                        </ul>
+                    </p>
+                    <h3><b>Functions</b></h3>
+                    <p>
+                        <ul>
+                            <li>Picks up objects.</li>
+                            <li>Carry objects from storage shelf to basket.</li>
+                            <li>Scan barcode and follow planned path to basket.</li>
+                            <li>Track inventory in a database.</li>
+                        </ul>
+                    </p>
+                </div>
+            </div>
+            <div class="section-block">
+                <h3><b>Timeline</b></h3>
+                <div class="track">
+                    <div class="marker"></div>
+                </div>
+            </div>
+        </main>
+</div>
+
+<style>
+    #background {
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		z-index: -1;
+	}
+
+    main {
+        display: grid;
+        justify-content: center;
+        gap: 2rem;
+        margin: 2rem;
+        padding-bottom: 2rem;
+        font-family: Open Sans, sans-serif;
+    }
+
+    .section-block {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background-color: #ffffff90;
+        padding: 2rem;
+    }
+
+    #title {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 2rem;
+        color: #ffffff;
+
+        background-color: #00000090;
+        position: relative;
+        place-items: center;
+    }
+
+    .description {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    #cover {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -1;
+    }
+</style>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Sajid Monowar - Portfolio</title>
+	</head>
+	<body>
+        <a href="/" id="go-back">Go Back</a>
+		<slot />
+	</body>
+</html>
+
+<style>
+	html {
+		background-color: #e8e5da;
+	}
+
+    #go-back {
+        position: sticky;
+        background-color: #ffffff;
+        padding: 0.5rem;
+        border-radius: 0.25rem;
+        top: 1rem;
+        left: 1rem;
+        color: #000000;
+        z-index: 1;
+    }
+
+	html,
+	body {
+		margin: 0;
+		width: 100%;
+		height: 100%;
+	}
+</style>

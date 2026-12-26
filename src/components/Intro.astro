@@ -1,16 +1,17 @@
 ---
 import background from '../assets/background.svg';
 import headshot from '../assets/headshot.jpg';
-import project1 from '../assets/project1_thumbnail.png';
+import project1 from '../assets/project1_thumbnail.jpg';
+import { Image } from 'astro:assets';
 ---
 
 <div id="container">
-    <img id="background" src={background.src} alt="" fetchpriority="high" />
+    <Image id="background" src={background} alt="" fetchpriority="high" />
     <main>
         <div id="scroll-track">
             <section id="hero">
                 <div class="hero-heading">
-                    <img src={headshot.src} alt="Sajid Monowar" id="headshot" />
+                    <Image src={headshot} alt="Sajid Monowar" id="headshot" loading="eager" />
                     <h1>Hi, I'm Sajid Monowar</h1>
                 </div>
                 <p>I'm a first-year engineering student pursuing Mechanical Engineering with a potential focus in HVAC.</p>
@@ -19,19 +20,19 @@ import project1 from '../assets/project1_thumbnail.png';
         <section id="links">
             <h1 style="align-self: flex-start;">Projects</h1>
             <div class="project-tile">
-                <img src={project1.src} alt="Project 1 Thumbnail" />
+                <Image src={project1} alt="Project 1 Thumbnail" />
                 <div class="project-short-description">
                     <a href="/project1">McMaster ENG 1P13 - Project 1</a>
-                    <p>Short Description of Project 1</p>
+                    <p>A robotic end effector to manage an order management system to pick and package items based on user requests.</p>
                 </div>
             </div>
-            <div class="project-tile">
+            <!-- <div class="project-tile">
                 <img src={} alt="Dome Generator Thumbnail" />
                 <div class="project-short-description">
                     <a href="/dome_generator">Custom FEA Geodesic Dome Generator</a>
                     <p>Short Description of Dome Generator</p>
                 </div>
-            </div>
+            </div> -->
         </section>
     </main>
 </div>
@@ -66,6 +67,7 @@ import project1 from '../assets/project1_thumbnail.png';
 		display: grid;
         align-items: center;
 		justify-content: center;
+        font-family: Open Sans, sans-serif;
 	}
 
     #scroll-track {
@@ -136,11 +138,16 @@ import project1 from '../assets/project1_thumbnail.png';
 		margin-top: 0.25em;
 	}
 
+    p {
+        font-size: 17px;
+    }
+
     #links {
 		display: flex;
         flex-direction: column;
 		gap: 32px;
         margin-bottom: 3rem;
+        min-height: 40vh;
 	}
 
 	#links a {
