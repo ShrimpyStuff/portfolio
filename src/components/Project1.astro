@@ -7,86 +7,165 @@ import { Image } from 'astro:assets';
 ---
 
 <div id="container">
-        <Image id="background" src={background} alt="" fetchpriority="high" />
-        <main>
-            <div id="title" class="section-block">
-                <Image src={inventor_cover} alt="Autodesk Inventor Cover" id="cover" loading="eager"/>
-                <h1>McMaster ENG 1P13 - Project 1</h1>
-                <p style="max-width: 65ch;">A Robotic End Effector to manage a order management system based on the QArm system from Quanser.<br/><br/>The end effector was designed to specifications requiring it to pick up a wide variety of objects and place them in a designated storage space in a smooth, articulate motion.</p>
+    <Image id="background" src={background} alt="" fetchpriority="high" />
+    <main>
+        <div id="title" class="section-block">
+            <Image src={inventor_cover} alt="Autodesk Inventor Cover" id="cover" loading="eager"/>
+            <h1>McMaster ENG 1P13 - Project 1</h1>
+            <p style="max-width: 65ch;">A Robotic End Effector to manage a order management system based on the QArm system from Quanser.<br/><br/>The end effector was designed to specifications requiring it to pick up a wide variety of objects and place them in a designated storage space in a smooth, articulate motion.</p>
+        </div>
+        <div class="section-block description">
+            <div style="display: flex; flex-direction: column; gap: 0; align-items: center;">
+                <Image src={project1_final} alt="Project 1 Thumbnail" height="250" width="250" loading="eager" />
+                <p style="font-size: 0.875rem; margin-top: 0; max-width: 250px;">Our robotic end effector picking up a witch hat item.</p>
             </div>
-            <div class="section-block description">
-                <div style="display: flex; flex-direction: column; gap: 0; align-items: center;">
-                    <Image src={project1_final} alt="Project 1 Thumbnail" height="250" width="250" loading="eager" />
-                    <p style="font-size: 0.875rem; margin-top: 0; max-width: 250px;">Our robotic end effector picking up a witch hat item.</p>
-                </div>
-                <div>
-                    <h3><b>Additional information about Project 1</b></h3>
-                    <p>
-                    <b>Project overview:</b> Development of a robotic package-handling system using the Quanser QArm to transport objects between designated storage and shipping locations based on order information.
-                    </p>
-                    <p>
-                        <b>Sub-team problem statement:</b> Design an end effector capable of securely gripping and handling objects of different sizes and geometries while remaining lightweight and compatible with the QArm.
-                    </p>
-                </div>
+            <div>
+                <h3><b>Additional information about Project 1</b></h3>
+                <p>
+                <b>Project overview:</b> Development of a robotic package-handling system using the Quanser QArm to transport objects between designated storage and shipping locations based on order information.
+                </p>
+                <p>
+                    <b>Team problem statement:</b> Design an end effector capable of securely gripping and handling objects of different sizes and geometries while remaining lightweight and compatible with the QArm.
+                </p>
             </div>
-            <div class="section-block description">
-                <div style="display: flex; flex-direction: column; gap: 0; align-items: center;">
-                    <Image src={sign_up_screenshot} alt="Project 1 Thumbnail" width="370" height="250" loading="eager" fit="cover" position="left"/>
-                    <p style="font-size: 0.875rem; margin-top: 0; max-width: 250px;">Our robotic end effector picking up a witch hat item.</p>
-                </div>
-                <div>
-                    <h3><b>Objectives</b></h3>
-                    <p>
-                        <ul>
-                            <li>Accommodate a variety of object shapes and sizes.</li>
-                            <li>Maintain a secure grip during transportation.</li>
-                            <li>Maintain a smooth, articulate, and maneuverable design.</li>
-                        </ul>
-                    </p>
-                    <h3><b>Constraints</b></h3>
-                    <p>
-                        <ul>
-                            <li>Primarily 3D-printed PLA construction.</li>
-                            <li>Lightweight design target of under 100 g, including fasteners.</li>
-                            <li>Compatibility with the Quanser QArm and standard barcode readers.</li>
-                            <li>Limited material and fabrication time.</li>
-                        </ul>
-                    </p>
-                    <h3><b>Functions</b></h3>
-                    <p>
-                        <ul>
-                            <li>Picks up objects.</li>
-                            <li>Carry objects from storage shelf to basket.</li>
-                            <li>Scan barcode and follow planned path to basket.</li>
-                            <li>Track inventory in a database.</li>
-                        </ul>
-                    </p>
-                </div>
+        </div>
+        <div class="section-block description">
+            <div style="display: flex; flex-direction: column; gap: 0; align-items: center;">
+                <Image src={sign_up_screenshot} alt="Project 1 Thumbnail" width="370" height="250" fit="cover" position="left"/>
+                <p style="font-size: 0.875rem; margin-top: 0; max-width: 250px;">Our robotic end effector picking up a witch hat item.</p>
             </div>
-            <div class="section-block">
-                <h3><b>Timeline</b></h3>
-                <div class="track">
-                    <div class="marker"></div>
-                </div>
+            <div>
+                <h3><b>Objectives</b></h3>
+                <p>
+                    <ul>
+                        <li>Accommodate a variety of object shapes and sizes.</li>
+                        <li>Maintain a secure grip during transportation.</li>
+                        <li>Maintain a smooth, articulate, and maneuverable design.</li>
+                    </ul>
+                </p>
+                <h3><b>Constraints</b></h3>
+                <p>
+                    <ul>
+                        <li>Primarily 3D-printed PLA construction.</li>
+                        <li>Lightweight design target of under 100 g, including fasteners.</li>
+                        <li>Compatibility with the Quanser QArm and standard barcode readers.</li>
+                        <li>Limited material and fabrication time.</li>
+                    </ul>
+                </p>
+                <h3><b>Functions</b></h3>
+                <p>
+                    <ul>
+                        <li>Picks up objects.</li>
+                        <li>Carry objects from storage shelf to basket.</li>
+                        <li>Scan barcode and follow planned path to basket.</li>
+                        <li>Track inventory in a database.</li>
+                    </ul>
+                </p>
             </div>
-        </main>
+        </div>
+        <div class="section-block">
+            <h3><b>Timeline</b></h3>
+            <div class="buttons">
+                <button id="design-button" style="margin-top: 1rem;">Design and Iteration</button>
+                <button id="fabrication-button" style="margin-top: 1rem;">Fabrication</button>
+                <button id="tuning-button" style="margin-top: 1rem;">Tuning and Presentation</button>
+            </div>
+            <div class="track">
+                <div id="design-marker" class="marker"></div>
+            </div>
+        </div>
+        <div class="member-details">
+            <div class="section-block member-item">
+                <h3><b>Mechanical Design and Development</b></h3>
+                <p>Our team designed and fabricated a custom robotic gripper using Autodesk Inventor and 3D-printed PLA components. The final mechanism used a rack-and-pinion system to convert the QArm's servo rotation into linear movement, allowing the gripping arms to open and close.</p>
+
+                <p><strong>Key design features included:</strong></p>
+
+                <ul>
+                <li><strong>Rack-and-pinion mechanism:</strong> Translated rotational actuator motion into controlled linear movement of the gripping arms.</li>
+                <li><strong>Adaptive gripping surfaces:</strong> Silicone Self-Fusing tape allowed the gripper to conform to objects with different shapes and surface geometries.</li>
+                <li><strong>PVC foam cushioning:</strong> Closed-cell foam tape provided additional contact area, cushioning, and friction to reduce object slippage.</li>
+                <li><strong>Lightweight construction:</strong> Custom 3D-printed PLA components reduced weight and mechanical complexity while maintaining structural support.</li>
+                <li><strong>Mechanical refinements:</strong> Longer rack gears, end stops, improved screw positioning, and thicker elastic bands improved the consistency of the gripping mechanism.</li>
+                </ul>
+
+                <p><strong>Prototyping and Testing</strong></p>
+                <ul>
+                    <li>The design underwent multiple iterations to address mechanical interference, insufficient gripping strength, and limitations in object accessibility.</li>
+                    <li>The final prototype was tested with six different objects: a sponge, bottle, rook, twelve-sided die, witch hat, and bowl. Five objects could be picked up directly, while the bowl required an additional flipping movement before gripping.</li>
+                    <li>These tests demonstrated that one mechanical end effector could accommodate a variety of objects without requiring specialized attachments.</li>
+                </ul>
+            </div>
+            <div class="section-block member-item">
+                <h3><b>Personal Contributions</b></h3>
+
+                <p>As the team manager, I helped coordinate the project's development while contributing directly to the mechanical design and software planning.</p>
+
+                <p><strong>Mechanical Design and CAD Modelling</strong></p>
+                <ul>
+                    <li> Led the initial CAD modelling and development of the team's mechanical assembly.</li>
+                    <li>Developed preliminary mechanism concepts involving interconnected gears, cams, and self-locking mechanisms to achieve controlled gripping motion.</li>
+                    <li>Designed and refined the gripping claw components, considering their geometry, attachment points, and interaction with the gripping mechanism.</li>
+                    <li>Considered actuator compatibility, mechanical stability, weight distribution, and component positioning when evaluating design alternatives.</li>
+                    <li>Incorporated design feedback to improve component clearances, structural support, and overall assembly reliability.</li>
+                </ul>
+
+                <p><strong>Software and System Integration</strong></p>
+                <ul>
+                    <li>Developed flowcharts for the "sign_up()" and "authenticate()" functions as part of the automated package-handling software.</li>
+                    <li>Participated in coordinating the integration and testing of the mechanical gripper with the QArm and its control program.</li>
+                </ul>
+
+                <p><strong>Team Coordination</strong></p>
+                <ul> 
+                    <li> Served as team manager, helping organize project tasks, coordinate meetings, and monitor progress.</li>
+                    <li> Helped coordinate the division of responsibilities between mechanical design, fabrication, and programming.</li>
+                    <li> Assesed progress and reinforced team collaboration to ensure that the project met its objectives and deadlines.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
 </div>
 
+<script>
+    const design = document.getElementById('design-button');
+    const fabrication = document.getElementById('fabrication-button');
+    const tuning = document.getElementById('tuning-button');
+    const marker = document.getElementById('design-marker');
+
+    design?.addEventListener('click', () => {
+    marker!.style.transform = 'translateX(0%)';
+    });
+    fabrication?.addEventListener('click', () => {
+    marker!.style.transform = 'translateX(100%)';
+    }); 
+    tuning?.addEventListener('click', () => {
+        marker!.style.transform = 'translateX(200%)';
+    });
+</script>
+
 <style>
+    #container,
+    #container * {
+        box-sizing: border-box;
+    }
+
     #background {
 		position: fixed;
 		top: 0;
 		left: 0;
-		width: 100%;
+		width: 100vw;
 		height: 100%;
 		z-index: -1;
 	}
 
     main {
-        display: grid;
+        display: flex;
+        flex-direction: column;
         justify-content: center;
         gap: 2rem;
-        margin: 2rem;
+        width: min(100% - 2rem, 80rem);
+        margin: 2rem auto;
         padding-bottom: 2rem;
         font-family: Open Sans, sans-serif;
     }
@@ -98,6 +177,7 @@ import { Image } from 'astro:assets';
         justify-content: center;
         background-color: #ffffff90;
         padding: 2rem;
+        min-width: 0;
     }
 
     #title {
@@ -112,9 +192,20 @@ import { Image } from 'astro:assets';
         place-items: center;
     }
 
+    #title h1,
+    #title p,
+    .description > div {
+        min-width: 0;
+    }
+
+    #container img:not(#cover) {
+        max-width: 100%;
+        height: auto;
+    }
+
     .description {
         display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
         align-items: center;
         gap: 2rem;
     }
@@ -126,5 +217,74 @@ import { Image } from 'astro:assets';
         height: 100%;
         object-fit: cover;
         z-index: -1;
+    }
+
+    @media (max-width: 700px) {
+        main {
+            width: calc(100% - 1.5rem);
+            margin: 1rem auto;
+            gap: 1rem;
+        }
+
+        .section-block {
+            padding: 1.25rem;
+        }
+
+        #title,
+        .description {
+            grid-template-columns: minmax(0, 1fr);
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        #title {
+            text-align: center;
+        }
+    }
+
+    @media (max-width: 400px) {
+        .section-block {
+            padding: 1rem;
+        }
+    }
+
+    .track {
+        box-sizing: border-box;
+        position: relative;
+        width: 100%;
+        height: 4px;
+        background-color: #6D8196;
+        margin-top: 1rem;
+        border-radius: 999px;
+    }
+
+    .marker {
+        box-sizing: border-box;
+        position: relative;
+        top: -4px;
+        left: 0;
+        transform: translateX(0%);
+        width: calc(100% / 3);
+        height: 12px;
+        background-color: #F59E0B;
+        border-radius: 999px;
+    }
+
+    .buttons {
+        display: flex;
+        justify-content: space-between;
+        gap: 25rem;
+    }
+
+    .member-details {
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
+        justify-content: space-between;
+    }
+
+    .member-item {
+        flex: 1;
+        min-width: 0;
     }
 </style>

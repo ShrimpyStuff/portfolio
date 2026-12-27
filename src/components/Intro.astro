@@ -6,7 +6,7 @@ import project1 from '../assets/project1_thumbnail.jpg';
 ---
 
 <div id="container">
-    <Image id="background" src={background} alt="" fetchpriority="high" />
+    <Image id="background" src={background} alt="" loading="eager" fetchpriority="high" />
     <main>
         <div id="scroll-track">
             <section id="hero">
@@ -95,6 +95,7 @@ import project1 from '../assets/project1_thumbnail.jpg';
         inset: 0;
         background-image: url('../assets/headshot.jpg');
         background-size: 80% auto;
+        background-repeat: no-repeat;
         background-position: 46% 9%;
         z-index: 0;
 
