@@ -12,7 +12,10 @@ import { Image } from 'astro:assets';
         <div id="title" class="section-block">
             <Image src={inventor_cover} alt="Autodesk Inventor Cover" id="cover" loading="eager"/>
             <h1>McMaster ENG 1P13 - Project 1</h1>
-            <p style="max-width: 65ch;">A Robotic End Effector to manage a order management system based on the QArm system from Quanser.<br/><br/>The end effector was designed to specifications requiring it to pick up a wide variety of objects and place them in a designated storage space in a smooth, articulate motion.</p>
+            <p style="max-width: 65ch;">A robotic end effector developed for the Quanser QArm as part of an automated package-handling system. The gripper was designed to pick up objects with varying shapes and sizes and transport them to designated storage and shipping locations.
+                <br/><br/>
+                The project focused on developing a lightweight, mechanically reliable gripping mechanism capable of handling a variety of objects while maintaining smooth and controlled movement.
+            </p>
         </div>
         <div class="section-block description">
             <div style="display: flex; flex-direction: column; gap: 0; align-items: center;">
@@ -32,55 +35,55 @@ import { Image } from 'astro:assets';
         <div class="section-block description">
             <div style="display: flex; flex-direction: column; gap: 0; align-items: center;">
                 <Image src={sign_up_screenshot} alt="Project 1 Thumbnail" width="370" height="250" fit="cover" position="left"/>
-                <p style="font-size: 0.875rem; margin-top: 0; max-width: 250px;">Our robotic end effector picking up a witch hat item.</p>
+                <p style="font-size: 0.875rem; margin-top: 0; max-width: 250px;">My implementation of the sign_up() function.</p>
             </div>
             <div>
                 <h3><b>Objectives</b></h3>
-                <p>
-                    <ul>
-                        <li>Accommodate a variety of object shapes and sizes.</li>
-                        <li>Maintain a secure grip during transportation.</li>
-                        <li>Maintain a smooth, articulate, and maneuverable design.</li>
-                    </ul>
-                </p>
+                <ul>
+                    <li>Accommodate a variety of object shapes and sizes.</li>
+                    <li>Maintain a secure grip during transportation.</li>
+                    <li>Maintain a smooth, articulate, and maneuverable design.</li>
+                </ul>
                 <h3><b>Constraints</b></h3>
-                <p>
-                    <ul>
-                        <li>Primarily 3D-printed PLA construction.</li>
-                        <li>Lightweight design target of under 100 g, including fasteners.</li>
-                        <li>Compatibility with the Quanser QArm and standard barcode readers.</li>
-                        <li>Limited material and fabrication time.</li>
-                    </ul>
-                </p>
+                <ul>
+                    <li>Primarily 3D-printed PLA construction.</li>
+                    <li>Lightweight design target of under 100 g, including fasteners.</li>
+                    <li>Compatibility with the Quanser QArm and standard barcode readers.</li>
+                    <li>Limited material and fabrication time.</li>
+                </ul>
                 <h3><b>Functions</b></h3>
-                <p>
-                    <ul>
-                        <li>Picks up objects.</li>
-                        <li>Carry objects from storage shelf to basket.</li>
-                        <li>Scan barcode and follow planned path to basket.</li>
-                        <li>Track inventory in a database.</li>
-                    </ul>
-                </p>
+                <ul>
+                    <li>Picks up objects.</li>
+                    <li>Carry objects from storage shelf to basket.</li>
+                    <li>Scan barcode and follow planned path to basket.</li>
+                    <li>Track inventory in a database.</li>
+                </ul>
             </div>
         </div>
         <div class="section-block">
             <h3><b>Timeline</b></h3>
             <div class="buttons">
                 <button id="design-button" aria-pressed="true">
-                    <span class="timeline-number" aria-hidden="true">01</span>
                     <span>Design and Iteration</span>
                 </button>
                 <button id="fabrication-button" aria-pressed="false">
-                    <span class="timeline-number" aria-hidden="true">02</span>
                     <span>Fabrication</span>
                 </button>
                 <button id="tuning-button" aria-pressed="false">
-                    <span class="timeline-number" aria-hidden="true">03</span>
                     <span>Tuning and Presentation</span>
                 </button>
             </div>
             <div class="track">
                 <div id="design-marker" class="marker"></div>
+            </div>
+            <div class="timeline-dates">
+                <p>October 2026</p>
+                <p>December 2026</p>
+            </div>
+            <div class="timeline-text">
+                <p id="design-text" style="display: block;">Developed initial mechanical designs for the end effector in CAD, iterating on the design to improve gripping strength, accessibility, and reliability.</p>
+                <p id="fabrication-text" style="display: none;">Fabricated multiple PLA prototypes and the final design, and assembled the components into a functional end effector addressing component structure and construction challenges.</p>
+                <p id="tuning-text" style="display: none;">Tested the completed gripper with six different objects, refined its performance, and presented the project.</p>
             </div>
         </div>
         <div class="member-details">
@@ -121,28 +124,61 @@ import { Image } from 'astro:assets';
 
                 <p><strong>Software and System Integration</strong></p>
                 <ul>
-                    <li>Developed flowcharts for the "sign_up()" and "authenticate()" functions as part of the automated package-handling software.</li>
-                    <li>Participated in coordinating the integration and testing of the mechanical gripper with the QArm and its control program.</li>
+                    <li>Developed flowcharts and implemented the "sign_up()" and "authenticate()" functions for the automated package-handling software.</li>
+                    <li>Wrote the "main()" and "pack_products()" functions and integrated code developed by each team member into a unified program.</li>
+                    <li>Coordinated the integration and testing of the mechanical gripper with the QArm and its control program.</li>
+                    <li>Tuned QArm positions to ensure the robot could reliably perform the required movements during package handling.</li>
                 </ul>
 
                 <p><strong>Team Coordination</strong></p>
                 <ul> 
                     <li> Served as team manager, helping organize project tasks, coordinate meetings, and monitor progress.</li>
                     <li> Helped coordinate the division of responsibilities between mechanical design, fabrication, and programming.</li>
-                    <li> Assesed progress and reinforced team collaboration to ensure that the project met its objectives and deadlines.</li>
+                    <li> Assessed progress and reinforced team collaboration to ensure that the project met its objectives and deadlines.</li>
                 </ul>
             </div>
+        </div>
+        <div class="section-block">
+            <h3><b>Skills Developed</b></h3>
+            <p><strong>Technical Skills</strong></p>
+            <ul>
+                <li>Mechanical design, CAD modelling, and assembly development using Autodesk Inventor.</li>
+                <li>3D slicing, printing, and assembly of mechanical components.</li>
+                <li>Programming and software development for robotic control systems including utilizing bcrypt for encryption and hashing.</li>
+            </ul>
+            <p><strong>Professional and Managerial Skills</strong></p>
+            <ul>
+                <li>Task delegation and time management.</li>
+                <li>Team leadership, coordination, and collaborative decision-making.</li>
+                <li>Problem-solving through prototyping and iterative design processes.</li>
+            </ul>
+        </div>
+        <div class="section-block">
+            <h3><b>Reflection</b></h3>
+            <p></p>
+        </div>
+        <div class="section-block">
+            <h3><b>Additional Images</b></h3>
+            <!-- <Image src={project1_final} alt="Project 1 Thumbnail" height="250" width="250" loading="lazy" /> -->
         </div>
     </main>
 </div>
 
 <script>
     const buttons = document.querySelectorAll<HTMLButtonElement>('.buttons button');
+    const text = document.querySelectorAll<HTMLParagraphElement>('.timeline-text p');
     const marker = document.getElementById('design-marker');
 
     buttons.forEach((button, index) => {
         button.addEventListener('click', () => {
             buttons.forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
+            text.forEach((item, i) => {
+                if (i === index) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
             marker?.style.setProperty('transform', `translateX(${index * 100}%)`);
         });
     });
@@ -241,6 +277,11 @@ import { Image } from 'astro:assets';
             gap: 1rem;
         }
 
+        .member-details {
+            flex-direction: column;
+            gap: 1rem;
+        }
+
         #title {
             text-align: center;
         }
@@ -309,7 +350,6 @@ import { Image } from 'astro:assets';
 
     .buttons button:hover {
         transform: translateY(-2px);
-        border-color: #d97706;
         box-shadow: 0 6px 14px rgb(15 23 42 / 14%);
     }
 
@@ -319,27 +359,8 @@ import { Image } from 'astro:assets';
     }
 
     .buttons button[aria-pressed="true"] {
-        border-color: #d97706;
-        background: #fff7e6;
+        background: #fcf4e3;
         box-shadow: 0 4px 12px rgb(217 119 6 / 18%);
-    }
-
-    .timeline-number {
-        display: grid;
-        place-items: center;
-        width: 1.65rem;
-        height: 1.65rem;
-        border-radius: 50%;
-        background: #e8edf3;
-        color: #42566d;
-        font-size: 0.7rem;
-        font-weight: 700;
-        letter-spacing: 0.04em;
-    }
-
-    .buttons button[aria-pressed="true"] .timeline-number {
-        background: #f59e0b;
-        color: #233448;
     }
 
     .member-details {
@@ -352,5 +373,14 @@ import { Image } from 'astro:assets';
     .member-item {
         flex: 1;
         min-width: 0;
+    }
+
+    .timeline-dates {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        margin-top: 0.5rem;
+        font-size: 0.875rem;
+        color: #233448;
     }
 </style>
