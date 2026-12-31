@@ -3,6 +3,7 @@ import background from '../assets/background.svg';
 import project1_final from '../assets/project1_thumbnail.jpg';
 import inventor_cover from '../assets/inventor_cover.png';
 import sign_up_screenshot from '../assets/sign_up_screenshot.png';
+import rubber_band_assembly from '../assets/RubberBandAssembly.png';
 import { Image } from 'astro:assets';
 ---
 
@@ -155,11 +156,21 @@ import { Image } from 'astro:assets';
         </div>
         <div class="section-block">
             <h3><b>Reflection</b></h3>
-            <p></p>
+            <p>The Robotic End Effector was a valuable project that made me recognize the importance of prototyping and testing when manufacturing products. It taught me how to apply engineering principles to a tangible creation, strengthening many problem-solving and teamwork skills. I gained valuable experience in mechanical design, programming, robotic system integration, and project management.</p>
+            <p>One of the main challenges we faced was creating a stiff arm design without interference between the components. The rack and pinion system relied on low friction to ensure smooth operation as the servo driving the system struggled to apply a great amount of torque. This problem was mitigated by focusing on a thin design and redesigning the guide channel for the rack and pinion system many times over iterations. I quickly came to realize the differences between a CAD model and an actual physical prototype, recognizing there were many interactions we as a group could not foresee during the initial design phase in CAD. This was shown when I redesigned and reprinted the guide channel multiple times to control the alignment of the components, but this could have been improved with better foresight to utilize closer to a t-slot channel which would have prevented us from needing to add another top plate to lock in the rail.</p>
+            <p>This reflected our biggest problem of arm deflection within our system which prevented our end effector from being able to grab onto small protruding features of objects without bending over them and slipping. To address these limitations, we continued refining the gripping mechanism by changing the claw geometry and adding cushioning and elastic material to improve grip. These changes helped the end effector accommodate a wider range of object shapes and reduced the likelihood of objects slipping during transportation. By the final testing stage, we were able to successfully pick up five of our six test objects directly. The bowl required an additional flipping movement before it could be gripped, which demonstrated the limitations of our design when interacting with objects of different geometries. This experience taught me that designing for a range of objects requires considering not only the gripping mechanism itself but also how objects interact with the mechanism during pickup.</p>
+            <p>Another important part of this project was developing and integrating the software required to operate the overall system. I implemented the "sign-up" and "authentication" functions, wrote the "main" and 'pack_products' functions, and integrated the functions developed by the other team members into one unified program. I also tuned the QArm positions to achieve the required movements during package handling. This gave me a better understanding of the challenges involved in controlling physical hardware through software In particular, tuning the QArm positions taught me how the physical mechanism showed non-idealistic behaviour under testing and the small adjustments required when programmed action does not match the actual behaviour, whether they be micro-adjustments or strategy-shifts to compensate.</p>
+            <p>As Team Manager, I also gained experience coordinating tasks and bringing together the work completed by different team members. One thing I learned was that dividing responsibilities does not necessarily finish the job of a manager. The individual mechanical and software components still need to be designed with the overall system in mind, and communication is important to ensure that everyone's work can be combined effectively. As a manager, I was required to check in with members of the team and work with them to ensure their tasks were completed to a high standard and on time while still completing my tasks. If I were to approach this project again and any other managerial positions, I would prioritize earlier integration of individual components and upfront, consistent communication. This would give us more time to identify problems between components and make improvements before the final stages of the project.</p>
+            <p>Overall, this project strengthened my understanding of the engineering design process and showed me the importance of continuous prototyping, testing, and refinement. I developed technical skills in mechanical design, programming, and robotic system integration, while also gaining experience in project coordination and teamwork. Most importantly, I learned that successful engineering requires adapting designs based on real-world results rather than relying solely on initial expectations. These lessons will be valuable in future projects where I will need to combine multiple engineering disciplines to develop a complete and functional system.</p>
         </div>
         <div class="section-block">
-            <h3><b>Additional Images</b></h3>
-            <!-- <Image src={project1_final} alt="Project 1 Thumbnail" height="250" width="250" loading="lazy" /> -->
+            <h3><b>Gallery</b></h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; justify-items: center;">
+                <Image src={inventor_cover} alt="Inventor Cover" loading="lazy" />
+                <Image src={project1_final} alt="Project 1 Thumbnail" width="250" loading="lazy" />
+                <Image src={sign_up_screenshot} alt="Sign Up Screenshot" loading="lazy"/>
+                <Image src={rubber_band_assembly} alt="Rubber Band Assembly" loading="lazy"/>
+            </div>
         </div>
     </main>
 </div>
@@ -382,5 +393,9 @@ import { Image } from 'astro:assets';
         margin-top: 0.5rem;
         font-size: 0.875rem;
         color: #233448;
+    }
+
+    .timeline-text p {
+        text-align: center;
     }
 </style>
